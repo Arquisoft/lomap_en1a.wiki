@@ -1,6 +1,6 @@
 # Report
 
-For this deliverable I have done section 2, section 11 and parts of section 9 and 12 of the documentation.
+For this deliverable I have done section 2, section 11 and parts of section 9 and 12 of the documentation. That is, the arquitecture constraints (technical, organizational, political), the design decisions, risks and technical debts and the glossary
 For the next deliverable, I think we should try to submit our parts of the work before the last day
 
 # Issues
