@@ -10,7 +10,7 @@
 * * Vanesa: agree
 * * Álvaro:
 * * Rubén: Agree
-* * Sergio:
+* * Sergio: Dissgree
 * * Diego: agree
 * [Sergio's self-report](https://github.com/Arquisoft/lomap_en1a/wiki/Report-Sergio-del-Rey) 
 * * Vanesa: agree
