@@ -1,0 +1,4 @@
+For this week's task I completed section 8 of the documentation of the project.
+The first thing I did was create a UML diagram included the classes and relationships that will conform our application. The first thing I tried was to use PlantUML to make the task easier, but after seeing the result I decided that it would look better if I created the diagram manually, so I used draw.io to create it. After that, I created a table describing all the classes, and three other subsections to talk about topics like privacy and security or session management.
+
+The hardest part of my work was deciding what to write and visualizing the solution, because nothing is implemented yet and that makes it harder to talk more deeply into the different points and think about topics I should focus on to explain.
