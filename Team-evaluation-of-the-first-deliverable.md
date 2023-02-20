@@ -9,7 +9,7 @@
 * [Pablo's self-report](https://github.com/Arquisoft/lomap_en1a/wiki/Report-Pablo-Vald%C3%A9s-Fern%C3%A1ndez) 
 * * Vanesa: agree
 * * Álvaro: agree
-* * Rubén: Disagree
+* * Rubén: Agree
 * * Sergio: Disagree
 * * Diego: Agree
 * [Sergio's self-report](https://github.com/Arquisoft/lomap_en1a/wiki/Report-Sergio-del-Rey) 
