@@ -3,12 +3,12 @@
 * [Diego's self-report](https://github.com/Arquisoft/lomap_en1a/wiki/Report-Diego-Morag%C3%B3n) 
 * * Vanesa: agree
 * * Pablo: agree
-* * Álvaro:
+* * Álvaro: agree
 * * Rubén: Agree
 * * Sergio: Agree
 * [Pablo's self-report](https://github.com/Arquisoft/lomap_en1a/wiki/Report-Pablo-Vald%C3%A9s-Fern%C3%A1ndez) 
 * * Vanesa: agree
-* * Álvaro:
+* * Álvaro: agree
 * * Rubén: Disagree
 * * Sergio: Disagree
 * * Diego: Agree
@@ -20,13 +20,19 @@
 * * Diego: Agree
 * [Vanesa's self-report](https://github.com/Arquisoft/lomap_en1a/wiki/Report-Vanesa-Alonso) 
 * * Pablo: agree
-* * Álvaro:
+* * Álvaro: agree
 * * Rubén: Agree
 * * Sergio: Agree
 * * Diego: Agree
 * [Rubén's self-report](https://github.com/Arquisoft/lomap_en1a/wiki/Rub%C3%A9n-del-Rey-%C3%81lvarez-report-(1st-deliverable)) 
 * * Vanesa: agree
 * * Pablo: agree
-* * Álvaro:
+* * Álvaro: agree
 * * Sergio: Agree
 * * Diego: Agree
+* [Álvaro's self-report](https://github.com/Arquisoft/lomap_en1a/wiki/Report-%C3%81lvaro-Gonz%C3%A1lez)
+* * Pablo: 
+* * Rubén: 
+* * Sergio: 
+* * Vanesa: 
+* * Diego: 
