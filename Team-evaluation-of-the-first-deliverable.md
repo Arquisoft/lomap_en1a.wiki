@@ -35,4 +35,4 @@
 * * Rubén: Agree
 * * Sergio: 
 * * Vanesa: 
-* * Diego: 
+* * Diego: Agree
