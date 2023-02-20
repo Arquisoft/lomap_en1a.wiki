@@ -7,5 +7,5 @@
 * [16-02-2023](https://github.com/Arquisoft/lomap_en1a/wiki/16-02-2023)
 
 ## Reports
-* [Reporte-Sergio](https://github.com/Arquisoft/lomap_en1a/wiki/Report-Sergio-del-Rey)
+* [Sergio del Rey 1st report](https://github.com/Arquisoft/lomap_en1a/wiki/Report-Sergio-del-Rey)
 * [Rubén del Rey 1st report](https://github.com/Arquisoft/lomap_en1a/wiki/Rub%C3%A9n-del-Rey-%C3%81lvarez-report-(1st-deliverable))
