@@ -34,5 +34,5 @@
 * * Pablo: 
 * * Rubén: Agree
 * * Sergio: 
-* * Vanesa: 
+* * Vanesa: agree
 * * Diego: 
