@@ -6,4 +6,4 @@
 * [13-02-2023](https://github.com/Arquisoft/lomap_en1a/wiki/13-02-2023)
 * [16-02-2023](https://github.com/Arquisoft/lomap_en1a/wiki/16-02-2023)
 * [Report Sergio del Rey]
-()
+(https://github.com/Arquisoft/lomap_en1a/wiki/Report-Sergio-del-Rey)
