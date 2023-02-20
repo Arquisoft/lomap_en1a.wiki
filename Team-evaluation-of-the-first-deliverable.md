@@ -32,7 +32,7 @@
 * * Diego: Agree
 * [Álvaro's self-report](https://github.com/Arquisoft/lomap_en1a/wiki/Report-%C3%81lvaro-Gonz%C3%A1lez)
 * * Pablo: 
-* * Rubén: 
+* * Rubén: Agree
 * * Sergio: 
 * * Vanesa: 
 * * Diego: 
