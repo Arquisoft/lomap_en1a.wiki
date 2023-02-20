@@ -11,22 +11,22 @@
 * * Álvaro:
 * * Rubén: Agree
 * * Sergio: Disagree
-* * Diego:
+* * Diego: Agree
 * [Sergio's self-report](https://github.com/Arquisoft/lomap_en1a/wiki/Report-Sergio-del-Rey) 
 * * Vanesa: agree
 * * Pablo: agree
 * * Álvaro: Agree
 * * Rubén: Agree
-* * Diego:
+* * Diego: Agree
 * [Vanesa's self-report](https://github.com/Arquisoft/lomap_en1a/wiki/Report-Vanesa-Alonso) 
 * * Pablo: agree
 * * Álvaro:
 * * Rubén: Agree
 * * Sergio: Agree
-* * Diego:
+* * Diego: Agree
 * [Rubén's self-report](https://github.com/Arquisoft/lomap_en1a/wiki/Rub%C3%A9n-del-Rey-%C3%81lvarez-report-(1st-deliverable)) 
 * * Vanesa: agree
 * * Pablo: agree
 * * Álvaro:
 * * Sergio: Agree
-* * Diego:
+* * Diego: Agree
