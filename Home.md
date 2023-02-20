@@ -12,4 +12,5 @@
 * [Diego Moragón 1st report](https://github.com/Arquisoft/lomap_en1a/wiki/Report-Diego-Morag%C3%B3n)
 * [Pablo Valdés 1st report](https://github.com/Arquisoft/lomap_en1a/wiki/Report-Pablo-Valdés-Fernández)
 * [Vanesa Alonso 1st report](https://github.com/Arquisoft/lomap_en1a/wiki/Report-Vanesa-Alonso)
+* [Álvar González 1st report](https://github.com/Arquisoft/lomap_en1a/wiki/Report-%C3%81lvaro-Gonz%C3%A1lez)
 * [Team evaluation of the reports](https://github.com/Arquisoft/lomap_en1a/wiki/Team-evaluation-of-the-first-deliverable)
