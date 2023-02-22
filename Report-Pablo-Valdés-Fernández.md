@@ -1,3 +1,0 @@
-The parts I carried out were sections 3.2 and 6 of the documentation.
-The first part was done by first drawing an initial version of the technical context using draw.io, and then adding a table explaining the components. The second was done by deciding three sample scenarios, and then adding the diagrams directly in the documentation file using PlantUML.
-Some relevant self-criticism is that the UML from section 3.2 could have been done using PlantUML as well, but it was not changed due to lack of time.
