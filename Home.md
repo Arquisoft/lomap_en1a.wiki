@@ -12,3 +12,4 @@
 * [20-03-2023](https://github.com/Arquisoft/lomap_en1a/wiki/2023-03-20)
 * [25-03-2023](https://github.com/Arquisoft/lomap_en1a/wiki/2023-03-25)
 * [27-03-2023](https://github.com/Arquisoft/lomap_en1a/wiki/2023-03-27)
+* [06-04-2023](https://github.com/Arquisoft/lomap_en1a/wiki/2023-04-06)
