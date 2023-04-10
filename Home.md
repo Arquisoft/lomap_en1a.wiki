@@ -1,6 +1,8 @@
 # Wiki 
+The wiki for the project can be found [here](https://arquisoft.github.io/lomap_en1a/).
 
 ## Minutes
+This is a list of the minutes created by the team, ordered chronologically:
 * [30-01-2023](https://github.com/Arquisoft/lomap_en1a/wiki/2023-01-30)
 * [06-02-2023](https://github.com/Arquisoft/lomap_en1a/wiki/2023-02-06)
 * [13-02-2023](https://github.com/Arquisoft/lomap_en1a/wiki/2023-02-13)
