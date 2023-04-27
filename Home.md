@@ -16,6 +16,7 @@ This is a list of the minutes created by the team, ordered chronologically:
 * [27-03-2023](https://github.com/Arquisoft/lomap_en1a/wiki/2023-03-27)
 * [06-04-2023](https://github.com/Arquisoft/lomap_en1a/wiki/2023-04-06)
 * [07-04-2023](https://github.com/Arquisoft/lomap_en1a/wiki/2023-04-07)
+* [27-04-2023](https://github.com/Arquisoft/lomap_en1a/wiki/2023-04-27)
 * [09-04-2023](https://github.com/Arquisoft/lomap_en1a/wiki/2023-04-09)
 * [10-04-2023](https://github.com/Arquisoft/lomap_en1a/wiki/2023-04-10)
 * [17-04-2023](https://github.com/Arquisoft/lomap_en1a/wiki/2023-04-17)
